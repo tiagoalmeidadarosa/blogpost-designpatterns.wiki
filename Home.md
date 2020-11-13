@@ -8,4 +8,7 @@ Este conceito de padrões foi introduzido por quatro desenvolvedores intitulados
   
 Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente existem mais de 80 padrões conhecidos que no geral são variações dos vinte e três patters do GoF.
   
-## Família de Design Patterns
+## Família de Design Patterns:
+### Creational Patterns:
+Fornecem meios de criação de um objeto e de como ele será instanciado.
+* Abstract Factory
