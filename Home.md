@@ -1,5 +1,5 @@
 # Design Patterns
-No processo de desenvolvimento de software é comum se deparar com desafios, e conforme o passar do tempo, através da experiência adquirida nota-se que alguns desses problemas são recorrentes em diferentes projetos. Para a solução de alguns desses problemas existem padrões de código já previamente testados, esses mecanismos são conhecidos como Design Patterns.
+No processo de desenvolvimento de software é comum se deparar com desafios, e conforme o passar do tempo, através da experiência adquirida nota-se que alguns desses problemas são recorrentes em diferentes projetos. Para a solução de alguns destes existem padrões de código já previamente testados, esses mecanismos são conhecidos como Design Patterns.
 
 ## O que são Design Patterns?
 
