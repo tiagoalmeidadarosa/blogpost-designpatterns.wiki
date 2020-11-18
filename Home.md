@@ -22,9 +22,27 @@ Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente exis
   
 ## Família de Design Patterns:
 ### Creational Patterns:
-Fornecem meios de criação de um objeto e de como ele será instanciado.
+Fornecem meios de criação de um objeto e de como ele será instanciado. Os padrões mais utilizados desse tipo são: Abstract Factory, Factory Method e Singleton. Veremos abaixo um trecho de código que representa o padrão Abstract Factory.
 * Abstract Factory
+   * Cria uma instância de diversas famílias de classes.
+
+### Structural Patterns:
+Tratam da composição de objetos por heranças e interfaces para diferentes funcionalidades. Os mais usuais são: Adapter, Facade e Composite. O trecho de código a seguir ilustra o que representa o padrão Adapter.
+* Adapter
+   * Compatibiliza objetos de interfaces diferentes. É uma forma inteligente de adaptar uma mudança na aplicação, sem precisar alterar a classe principal.
+
+### Behavioral Patterns:
+Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará como um caso prático de uso do padrão Observer.
+* Observer
+   * Uma forma de notificar mudanças a uma série de classes, toda vez que a classe abstrata muda, a lista de observadores subscritos são notificados.
+
+## Outros Design Patterns
+No site https://www.dofactory.com/net/design-patterns estão listados vários outros tipos de Design Patterns, com exemplos de código do mundo real escritos em C#, diagramas UML, bem como sua frequência de uso. O ideal para um desenvolvedor não é decorar todos, mas sim saber que existem.
+
+> Vale salientar que esses padrões só devem ser utilizados com conhecimento e se necessário, pois acarretam numa maior complexidade de código, às vezes desnecessariamente.
 
 ## Conclusão
 
+## Referência: 
+Curso de Fundamentos básicos de Arquitetura de Software, Desenvolvedor.io.
 https://www.opus-software.com.br/design-patterns/
