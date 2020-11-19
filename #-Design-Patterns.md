@@ -1,9 +1,10 @@
 
-No processo de desenvolvimento de software é comum se deparar com desafios, e conforme o passar do tempo, através da experiência adquirida nota-se que alguns desses problemas são recorrentes em diferentes projetos. Para a solução de alguns destes existem padrões de código já previamente testados, esses mecanismos são conhecidos como Design Patterns.
+No processo de desenvolvimento de software é comum se deparar com desafios, e conforme o passar do tempo, através da experiência adquirida nota-se que alguns desses problemas são recorrentes em diferentes projetos. Para a solução de alguns destes, existem padrões de código já previamente testados. Esses mecanismos são denominados como Design Patterns.
 
 ## O que são Design Patterns?
 
-Design Patterns são soluções de código para problemas recorrentes que envolvam a escrita de código orientado a objeto. Essa resolução de problemas normalmente são referentes a modelagem e estrutura do código, ou seja, quando a arquitetura não está flexível, o código não está testável, ou muito menos separado em responsabilidades, não respeitando os padrões SOLID.
+Design Patterns são soluções de código para problemas recorrentes que envolvam a escrita de código orientado a objeto. Essa resolução de problemas normalmente são referentes a modelagem e estrutura do código, auxiliando para uma arquitetura mais flexível, deixando o código mais testável, separado em responsabilidades e com baixo acoplamento, respeitando assim os padrões SOLID. 
+Trata-se então de uma definição de alto nível de como um problema comum pode ser solucionado.
 
 ### Objetivo
 O objetivo desses Design Patterns é não reinventar a roda e aplicar uma solução com um bom design de código.
@@ -13,16 +14,20 @@ O objetivo desses Design Patterns é não reinventar a roda e aplicar uma soluç
 Este conceito de padrões foi introduzido por quatro desenvolvedores intitulados como "Gang of Four" (GoF) que escreveram o livro “Design Patterns: Elements of Reusable Object-Oriented Software” com o objetivo de catalogar problemas comuns aos projetos de desenvolvimento de software e a forma de como resolvê-los. 
 Hoje este conceito conta com 23 padrões fundamentais.
   
-  (imagem com a lista de padrões)
+(Imagem com os 23 patterns)
+(Fonte: https://medium.com/@djesusnet/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf)
+(Legenda da imagem: "Cada letra representa uma família de pattern que estará descrito abaixo por exemplo: Letra C = Creational Design Patterns / Letra B = Behavioral Patterns / Letra S = Structural Design Patterns")
   
-Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente existem mais de 80 padrões conhecidos que no geral são variações dos vinte e três patters de GoF.
+Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente existem mais de 80 padrões conhecidos que no geral são variações dos 23 patters de GoF.
 
 ## Quais os benefícios?
-
+Design patterns são modelos que já foram previamente utilizados e testados, portanto podem representar um bom ganho de produtividade para os desenvolvedores, encurtando o caminho para novas features.
+Utilizar esses padrões também contribui para a organização e manutenção de projetos, já que esses padrões se baseiam em baixo acoplamento entre as classes e padronização do código.
+Além disso, com a padronização dos termos, as discussões técnicas são facilitadas. Citar o nome de um design pattern é mais prático do que explicar todo o seu comportamento.
   
 ## Família de Design Patterns:
 ### Creational Patterns:
-Fornecem meios de criação de um objeto e de como ele será instanciado. Os padrões mais utilizados desse tipo são: Abstract Factory, Factory Method e Singleton. Veremos abaixo um trecho de código que representa o padrão Abstract Factory.
+Fornecem meios de criação de um objeto e de como ele será instanciado. Alguns dos padrões mais utilizados desse tipo são: Abstract Factory, Factory Method e Singleton. Veremos abaixo um trecho de código que representa o padrão Abstract Factory:
 * Abstract Factory
    * Cria uma instância de diversas famílias de classes.
 
