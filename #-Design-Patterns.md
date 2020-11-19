@@ -17,7 +17,7 @@ Hoje este conceito conta com 23 padrões fundamentais.
 ![](https://miro.medium.com/max/1050/1*SPrJy2ScYlqKoy_wdvFyRQ.png)
 
 (Fonte: https://medium.com/@djesusnet/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf)
-(Legenda da imagem: "Cada letra representa uma família de pattern que estará descrito abaixo por exemplo: Letra C = Creational Design Patterns / Letra B = Behavioral Patterns / Letra S = Structural Design Patterns")
+(Legenda da imagem: "Cada letra representa uma família de pattern que estará descrito com mais detalhes na seção 'Família de Design Patterns' deste post: C = Creational Design Patterns / B = Behavioral Patterns / S = Structural Design Patterns")
   
 Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente existem mais de 80 padrões conhecidos que no geral são variações dos 23 patters de GoF.
 
@@ -39,9 +39,9 @@ Tratam da composição de objetos por heranças e interfaces para diferentes fun
    * Compatibiliza objetos de interfaces diferentes. É uma forma inteligente de adaptar uma mudança na aplicação, sem precisar alterar a classe principal.
 
 ### Behavioral Patterns:
-Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará como um caso prático de uso do padrão Observer.
+Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará um caso prático de uso do padrão Observer.
 * Observer
-   * Uma forma de notificar mudanças a uma série de classes, toda vez que a classe abstrata muda, a lista de observadores subscritos são notificados.
+   * Uma forma de notificar mudanças a uma série de classes, toda vez que a classe abstrata muda, a lista de observadores subscritos é notificada.
 
 ## Outros Design Patterns
 No site https://www.dofactory.com/net/design-patterns estão listados vários outros tipos de Design Patterns, com exemplos de código do mundo real escritos em C#, diagramas UML, bem como sua frequência de uso. O ideal para um desenvolvedor não é decorar todos, mas sim saber que existem.
