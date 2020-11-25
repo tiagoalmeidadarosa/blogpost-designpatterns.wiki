@@ -65,4 +65,3 @@ O ideal para um desenvolvedor não é decorar todos, mas sim saber que existem e
 
 ## Referência: 
 Curso de Fundamentos básicos de Arquitetura de Software, Desenvolvedor.io.
-https://www.opus-software.com.br/design-patterns/
