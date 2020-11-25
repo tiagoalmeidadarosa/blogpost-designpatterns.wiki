@@ -29,9 +29,11 @@ Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente exis
   
 ## Família de Design Patterns:
 ### Creational Patterns:
-Fornecem meios de criação de um objeto e de como ele será instanciado. Alguns dos padrões mais utilizados desse tipo são: Abstract Factory, Factory Method e Singleton. Veremos abaixo um trecho de código que representa o padrão Abstract Factory:
-* Abstract Factory
-   * Cria uma instância de diversas famílias de classes.
+Fornecem meios de criação de um objeto e de como ele será instanciado. Alguns dos padrões mais utilizados desse tipo são: Abstract Factory, Factory Method e Singleton. Veremos abaixo um trecho de código que representa o padrão Factory Method:
+* Factory Method
+   * Cria uma instância de diversas derivações de classes. A classe abstrata pode fornecer um objeto padrão, mas cada subclasse pode instanciar uma versão estendida do objeto.
+
+<Code: Seção 'Structural code in C#', na url: https://www.dofactory.com/net/factory-method-design-pattern>
 
 ### Structural Patterns:
 Tratam da composição de objetos por heranças e interfaces para diferentes funcionalidades. Os mais usuais são: Adapter, Facade e Composite. O trecho de código a seguir ilustra o que representa o padrão Adapter.
