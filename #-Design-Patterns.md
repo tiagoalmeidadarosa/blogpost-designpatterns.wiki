@@ -1,9 +1,9 @@
 
-No processo de desenvolvimento de software é comum se deparar com desafios, e conforme o passar do tempo, através da experiência adquirida nota-se que alguns desses problemas são recorrentes em diferentes projetos. Para a solução de alguns destes, existem padrões de código já previamente testados. Esses mecanismos são denominados como Design Patterns.
+No processo de desenvolvimento de software é comum se deparar com desafios, e conforme o passar do tempo, através da experiência adquirida, nota-se que alguns desses problemas são recorrentes em diferentes projetos. Para a solução de alguns destes, existem padrões de código já previamente testados. Esses mecanismos são denominados como Design Patterns.
 
 ## O que são Design Patterns?
 
-Design Patterns são soluções de código para problemas recorrentes que envolvam a escrita de código orientado a objeto. Essa resolução de problemas normalmente são referentes a modelagem e estrutura do código, auxiliando para uma arquitetura mais flexível, deixando o código mais testável, separado em responsabilidades e com baixo acoplamento, respeitando assim os padrões SOLID. 
+Design Patterns são soluções para problemas recorrentes que envolvam a escrita de código orientado a objeto. Essa resolução de problemas normalmente são referentes a modelagem e estrutura do código, auxiliando para uma arquitetura mais flexível, deixando o código mais testável, separado em responsabilidades e com baixo acoplamento, respeitando assim os padrões SOLID. 
 Trata-se então de uma definição de alto nível de como um problema comum pode ser solucionado.
 
 ### Objetivo
@@ -19,7 +19,7 @@ Hoje este conceito conta com 23 padrões fundamentais.
 (Fonte: https://medium.com/@djesusnet/design-patterns-gof-o-que-s%C3%A3o-e-quais-os-benef%C3%ADcios-9cd0cfdd6ebf)
 (Legenda da imagem: "Cada letra representa uma família de pattern que estará descrito com mais detalhes na seção 'Família de Design Patterns' deste post: C = Creational Design Patterns / B = Behavioral Patterns / S = Structural Design Patterns")
   
-Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente existem mais de 80 padrões conhecidos que no geral são variações dos 23 patters de GoF.
+Alguns desses padrões são muito utilizados e outros nem tanto. Atualmente existem mais de 80 padrões conhecidos, que no geral são variações dos 23 patters de GoF.
 
 ## Quais os benefícios?
 
@@ -39,7 +39,7 @@ Tratam da composição de objetos por heranças e interfaces para diferentes fun
    * Compatibiliza objetos de interfaces diferentes. É uma forma inteligente de adaptar uma mudança na aplicação, sem precisar alterar a classe principal.
 
 ### Behavioral Patterns:
-Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará um caso prático de uso do padrão Observer.
+Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará um caso prático de uso do padrão Observer.
 * Observer
    * Uma forma de notificar mudanças a uma série de classes, toda vez que a classe abstrata muda, a lista de observadores subscritos é notificada.
 
