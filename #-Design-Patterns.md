@@ -35,6 +35,7 @@ Fornecem meios de criação de um objeto e de como ele será instanciado. Alguns
 
 <Code: Seção 'Structural code in C#', na url: https://www.dofactory.com/net/factory-method-design-pattern>
 https://repl.it/languages/csharp
+https://carbon.now.sh/
 
 ### Structural Patterns:
 Tratam da composição de objetos por heranças e interfaces para diferentes funcionalidades. Os mais usuais são: Adapter, Facade e Composite. O trecho de código a seguir ilustra o que representa o padrão Adapter.
