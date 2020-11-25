@@ -33,9 +33,10 @@ Fornecem meios de criação de um objeto e de como ele será instanciado. Alguns
 * Factory Method
    * Cria uma instância de diversas derivações de classes. A classe abstrata pode fornecer um objeto padrão, mas cada subclasse pode instanciar uma versão estendida do objeto.
 
-<Code: Seção 'Structural code in C#', na url: https://www.dofactory.com/net/factory-method-design-pattern>
+Code file: FactoryMethod.cs
 https://repl.it/languages/csharp
 https://carbon.now.sh/
+
 Output?
 
 ### Structural Patterns:
@@ -43,14 +44,14 @@ Tratam da composição de objetos por heranças e interfaces para diferentes fun
 * Adapter
    * Compatibiliza objetos de interfaces diferentes. É uma forma inteligente de adaptar uma mudança na aplicação, sem precisar alterar a classe principal.
 
-<Code: Seção 'Structural code in C#', na url: https://www.dofactory.com/net/factory-method-design-pattern>
+Code file: Adapter.cs
 
 ### Behavioral Patterns:
 Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará um caso prático de uso do padrão Observer.
 * Observer
    * Uma forma de notificar mudanças a uma série de classes, toda vez que a classe abstrata muda, a lista de observadores subscritos é notificada.
 
-<Code: Seção 'Structural code in C#', na url: https://www.dofactory.com/net/observer-design-pattern>
+Code file: Observer.cs
 
 ## Outros Design Patterns
 No site https://www.dofactory.com/net/design-patterns estão listados vários outros tipos de Design Patterns, com exemplos de código do mundo real escritos em C#, diagramas UML, bem como sua frequência de uso.
