@@ -49,7 +49,7 @@ Code file: Adapter.cs
 ### Behavioral Patterns:
 Tratam das interações e comunicação entre os objetos além da divisão de responsabilidades. Pode-se citar aqui os seguintes padrões: Command, Strategy e Observer. O próximo mostrará um caso prático de uso do padrão Observer.
 * Observer
-   * Uma forma de notificar mudanças a uma série de classes, toda vez que a classe abstrata muda, a lista de observadores subscritos é notificada.
+   * Uma forma de notificar mudanças a uma série de classes. Toda vez que a classe abstrata muda, a lista de observadores subscritos é notificada.
 
 Code file: Observer.cs
 
@@ -59,8 +59,8 @@ No site https://www.dofactory.com/net/design-patterns estão listados vários ou
 > Vale salientar que esses padrões só devem ser utilizados com conhecimento e se necessário, pois acarretam numa maior complexidade de código, às vezes desnecessariamente.
 
 ## Conclusão
-Conhecer Design Patterns é algo de extrema importância no desenvolvimento de qualquer software atualmente, a demanda por serviços computacionais é cada vez mais exigente e estar de acordo esses padrões eleva o nível de qualidade da entrega. 
-A utilização desses mecanismos economiza o tempo de trabalho, auxilia na organização do código fonte, além de fornecer uma linguagem comum durante a documentação e discussões técnicas.
+Conhecer Design Patterns é algo de extrema importância no desenvolvimento de qualquer software atualmente. A demanda por serviços computacionais é cada vez mais exigente e estar de acordo com esses padrões eleva o nível de qualidade da entrega. 
+A utilização desses mecanismos economiza o tempo de trabalho e auxilia na organização do código fonte. Além de fornecer uma linguagem comum durante a documentação e discussões técnicas.
 O ideal para um desenvolvedor não é decorar todos, mas sim saber que existem e de que forma é possível aplicá-los.
 
 ## Referência: 
