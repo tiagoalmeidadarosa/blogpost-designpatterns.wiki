@@ -3,7 +3,7 @@ No processo de desenvolvimento de software é comum se deparar com desafios, e c
 
 ## O que são Design Patterns?
 
-Design Patterns são soluções para problemas recorrentes que envolvam a escrita de código orientado a objeto. Essa resolução de problemas normalmente são referentes a modelagem e estrutura do código, auxiliando para uma arquitetura mais flexível, deixando o código mais testável, separado em responsabilidades e com baixo acoplamento, respeitando assim os padrões SOLID. 
+Design Patterns são soluções para problemas recorrentes que envolvam a escrita de código orientado a objeto. Essa resolução de problemas é referente a modelagem e estrutura do código, auxiliando para uma arquitetura mais flexível, deixando o código mais testável, separado em responsabilidades e com baixo acoplamento, respeitando assim os padrões SOLID. 
 Trata-se então de uma definição de alto nível de como um problema comum pode ser solucionado.
 
 ### Objetivo
