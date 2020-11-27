@@ -7,7 +7,7 @@ Design Patterns são soluções para problemas recorrentes que envolvam a escrit
 Trata-se então de uma definição de alto nível de como um problema comum pode ser solucionado.
 
 ### Objetivo
-O objetivo desses Design Patterns é não reinventar a roda e aplicar uma solução com um bom design de código.
+O objetivo desses Design Patterns é não reinventar a roda e sim aplicar uma solução com um bom design de código.
 
 ### Origem
 
