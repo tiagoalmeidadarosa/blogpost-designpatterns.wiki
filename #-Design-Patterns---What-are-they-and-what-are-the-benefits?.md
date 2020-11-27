@@ -31,21 +31,21 @@ They provide ways to create an object and how it will be instantiated. Some of t
 * Factory Method
    * Creates an instance of several class derivations. The abstract class can provide a standard object, but each subclass can instantiate an extended version of the object.
 
-Code file: FactoryMethod.cs
+_Code file: FactoryMethod.cs_
 
 ### Structural Patterns:
 They manage the composition of objects by inheritance and interfaces for different functionalities. The most common are: Adapter, Facade, and Composite. The following code snippet illustrates what the Adapter pattern represents.
 * Adapter
    * Compatible objects of different interfaces. It is a smart way to adapt a change in the application, without having to change the main class.
 
-Code file: Adapter.cs
+_Code file: Adapter.cs_
 
 ### Behavioral Patterns:
 They deal with interactions and communication between objects in addition to the division of responsibilities. The following patterns can be mentioned here: Command, Strategy, and Observer. The next one will show a practical use case for the Observer pattern.
 * Observer
    * One way to notify changes to a number of classes. Every time the abstract class changes, the list of subscribed observers is notified.
 
-Code file: Observer.cs
+_Code file: Observer.cs_
 
 ## Outros Design Patterns
 On the website, https://www.dofactory.com/net/design-patterns are listed several other types of Design Patterns, with examples of real-world code written in C#, UML diagrams, as well as their frequency of use.
