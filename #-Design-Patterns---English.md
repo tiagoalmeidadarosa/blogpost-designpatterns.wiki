@@ -1,0 +1,1 @@
+In the software development process, it is common to face challenges, and as time passes, through the experience gained, it is noticed that some of these problems are recurrent in different projects. For the solution of some of these, there are code standards that have already been tested. These mechanisms are referred to as Design Patterns.
